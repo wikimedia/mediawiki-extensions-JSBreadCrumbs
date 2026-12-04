@@ -20,16 +20,21 @@ const jsbreadcrumbs_controller = ( function () {
 			const leadingDescription = config.LeadingDescription;
 			const siteName = mw.config.get( 'wgSiteName' );
 
-			// get the breadcrumbs from the cookie
-			let breadcrumbs = mw.cookie.get( 'mwext-jsbreadcrumbs' );
-			if ( breadcrumbs ) {
+			const userName = mw.config.get( 'wgUserName' ) || '';
+
+			// get the breadcrumbs from the cookie, unless they were saved for a
+			// different user of this browser
+			let breadcrumbs = [];
+			const cookie = mw.cookie.get( 'mwext-jsbreadcrumbs' );
+			if ( cookie ) {
 				try {
-					breadcrumbs = JSON.parse( breadcrumbs );
+					const saved = JSON.parse( cookie );
+					if ( saved && saved.user === userName && Array.isArray( saved.crumbs ) ) {
+						breadcrumbs = saved.crumbs;
+					}
 				} catch ( e ) {
-					breadcrumbs = [];
+					// start a new list
 				}
-			} else {
-				breadcrumbs = [];
 			}
 
 			// remove this URL from the breadcrumb list if it is already in it
@@ -90,7 +95,7 @@ const jsbreadcrumbs_controller = ( function () {
 			}
 
 			// save the breadcrumbs to the cookie
-			mw.cookie.set( 'mwext-jsbreadcrumbs', JSON.stringify( breadcrumbs ),
+			mw.cookie.set( 'mwext-jsbreadcrumbs', JSON.stringify( { user: userName, crumbs: breadcrumbs } ),
 				{ path: '/', expires: 30 * 24 * 60 * 60, secure: window.location.protocol === 'https:', sameSite: 'Strict' } );
 
 			const skin = mw.config.get( 'skin' );
