@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"jsbreadcrumbs-desc": "ٹیب بار دے ہیٹھاں بریڈ کرمبز دی ہک پٹی شامل کریندے",
+	"jsbreadcrumbs-intro-horizontal": "آخری {{PLURAL:$1|صفحہ|$1 صفحے}} ݙٹھے ڳئے:",
+	"jsbreadcrumbs-intro-vertical": "آخری {{PLURAL:$1|صفحہ|$1 صفحے}} ݙٹھے ڳئے",
+	"prefs-jsbreadcrumbs": "بریڈ کرمبز",
+	"prefs-jsbreadcrumbs-showaction": "عمل دے بریڈ کرمبز وکھاوو",
+	"prefs-jsbreadcrumbs-showcrumbs": "بریڈ کرمبز وکھاوو",
+	"prefs-jsbreadcrumbs-numberofcrumbs": "وکھاوݨ کیتے بریڈ کرمبز دی ودھ توں ودھ ڳنتری",
+	"prefs-jsbreadcrumbs-maxlength-horizontal": "افقی ہووݨ تے ہر بریڈ کرمب کیتے وکھاوݨ دی ودھ توں ودھ لمبائی",
+	"prefs-jsbreadcrumbs-maxlength-vertical": "عمودی ہووݨ تے ہر بریڈ کرمب کیتے وکھاوݨ دی ودھ توں ودھ لمبائی",
+	"prefs-jsbreadcrumbs-horizontal": "بریڈ کرمب راہ دی سمت افقی ہے",
+	"prefs-jsbreadcrumbs-showsite": "بریڈ کرمبز توں پہلے سائٹ دا ناں لاوو",
+	"prefs-jsbreadcrumbs-domain": "ایں ڈومین تے ساریاں سائٹاں کیتے بریڈ کرمبز وکھاوو"
+}
